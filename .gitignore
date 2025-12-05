@@ -1,0 +1,35 @@
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Environment Variables (Keep your secrets safe!)
+.env
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Media and Static Files
+# We ignore media because user uploads shouldn't be in code repositories
+media/
+# We ignore collected static files because they are generated automatically on the server
+staticfiles/
+
+# IDE and Editor settings (Optional but recommended)
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
